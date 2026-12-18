@@ -1,0 +1,12 @@
+name = "Omnisemantics"
+version = "0.1.0"
+defaultTargets = ["Omnisemantics"]
+
+[[require]]
+name = "cslib"
+git = "https://github.com/leanprover/cslib"
+rev = "5d861be63267a0680e6123f6a0e90a56b4c9fc22"
+
+[[lean_lib]]
+name = "Omnisemantics"
+allowNonModules = true
